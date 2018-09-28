@@ -27,3 +27,5 @@ hs_err_pid*
 */target/*
 /uaa/uaa.ipr
 /uaa/uaa.iws
+config.bat
+node_modules
